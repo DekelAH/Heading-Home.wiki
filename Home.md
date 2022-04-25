@@ -12,6 +12,12 @@ While developing the game I aimed for a scalable development while using the fol
 * EventSystem interfaces to detect buttons touch and release for player movement.
 * Kept on loose relations between classes using Events and mediators.
 
-# Installing
+### Installing
 
-* A quick download 
+A quick zip download, copy the Assets folder and paste it and replace the existing one in your Unity clean project. (5 min~)
+
+## Built With
+Unity Editor v2020.3.30f1
+
+## Author
+Dekel Aharon
