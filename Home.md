@@ -9,4 +9,9 @@ While developing the game I aimed for a scalable development while using the fol
 * Factory pattern for the creation of different types of obstacles and projectiles without repeating the same code.
 * MVC Pattern for data-view relations between view scripts and ScriptableObject in a way that they are not dependent one on another.
 * Aimed for single responsibility to each class to keep the code organized and clean.
-* 
+* EventSystem interfaces to detect buttons touch and release for player movement.
+* Kept on loose relations between classes using Events and mediators.
+
+# Installing
+
+* A quick download 
